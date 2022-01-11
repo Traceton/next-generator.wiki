@@ -14,3 +14,6 @@ This will generate a nextGenConfig with some default settings.
 - `pageType` can currently be set as `none` or `tailwindcss`. If using [Tailwind Css](https://tailwindcss.com/docs/guides/nextjs), make sure to follow the install instructions for Next.js [HERE](https://tailwindcss.com/docs/guides/nextjs).
 ### projectRootPath
 - `projectRootPath` can be configured for any route you want to prepend your generated code, but most people should just leave this blank.
+
+## Last step
+That's it! Now before running any command, all you have to do is run `nextGen` in your terminal, and you'll be prompted for a command. Now go check out [how to use next-generator](https://github.com/Traceton/next-generator/wiki/How-to-use)!

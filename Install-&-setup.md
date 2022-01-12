@@ -16,4 +16,4 @@ This will generate a nextGenConfig with some default settings.
 - `projectRootPath` can be configured for any route you want to prepend your generated code, but most people should just leave this blank.
 
 ## Last step
-That's it! Now before running any command, all you have to do is run `nextGen` in your terminal, and you'll be prompted for a command. Now go check out [how to use next-generator](https://github.com/Traceton/next-generator/wiki/How-to-use)!
+That's it! Now go check out [how to use next-generator](https://github.com/Traceton/next-generator/wiki/How-to-use)!

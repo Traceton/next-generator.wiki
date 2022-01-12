@@ -1,17 +1,14 @@
 # How to use next-generator
 
-### Before running any next-generator commands, you must start next-generator from the terminal(while being inside of your apps directory)
-
-Use the command:
-`nextGen` 
+### Make sure you're in the root directory of your app before running any commands.
 
 ### you can now enter any of the available commands below:
 
-`help` - Gives your versions readme and commands available with your version of next-generator
+`nextGen help` - Gives your versions readme and commands available with your version of next-generator
 
-`init` - Creates your nextGenConfig.json file with some default settings.
+`nextGen init` - Creates your nextGenConfig.json file with some default settings.
 
-`generate` - Used with the commands below to generate different components.
+`nextGen generate` - Used with the commands below to generate different components.
 
 ❗ New files will not overwrite existing ones ❗ 
 

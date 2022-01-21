@@ -13,6 +13,7 @@
 ❗ New files will not overwrite existing ones ❗ 
 
 ### Generate all crud routes, pages, models utility functions for a specific model and its attributes.
+❗ Remember, If using prisma and postgresql as your database, you need to run `npx prisma migrate dev` before starting your dev server❗
 
 Format : `generate crud model-name field-name:data-type field-name:data-type`
 
